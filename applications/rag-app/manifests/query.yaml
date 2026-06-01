@@ -36,5 +36,7 @@ spec:
   selector:
     app: query
   ports:
-    - port: 8000
+    - name: http
+      port: 8000
+      protocol: TCP
       targetPort: 8000
